@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "locale": "en",
-  "updatedAt": "2026-11-20T12:00:00.000Z",
+  "updatedAt": "2026-12-03T12:00:00.000Z",
 
   "identity": {
     "fullName": "Nicolás Agustín Cribb Barbaro",
@@ -70,6 +70,21 @@
   ],
 
   "roles": [
+    {
+      "id": "vexxana",
+      "company": "Vexxana AI",
+      "title": "Full Stack Developer",
+      "displayTitle": "Full Stack Developer",
+      "employmentType": "full-time",
+      "workMode": "remote",
+      "location": "Rosario, Argentina",
+      "start": "2026-12",
+      "end": null,
+      "context": {
+        "short": "Microcredit system: instalments, current accounts, invoicing, collections. Set up the Laravel 13 + React 19 monorepo with Inertia, per-action permissions, audit trail and CI."
+      },
+      "visibility": { "priority": 1 }
+    },
     {
       "id": "dinkum",
       "company": "Dinkum Interactive",
@@ -252,7 +267,7 @@
       },
       "skillIds": ["ruby"],
       "dimension": "ownership",
-      "visibility": { "priority": 2 }
+      "visibility": { "except": ["cv-ats"], "priority": 2 }
     },
     {
       "id": "adsmovil-audiencias",
@@ -307,7 +322,7 @@
       },
       "skillIds": ["vue", "quasar", "django", "scss", "docker", "wordpress", "javascript"],
       "dimension": "collaboration",
-      "visibility": { "priority": 2 }
+      "visibility": { "except": ["cv-ats"], "priority": 2 }
     }
   ],
 
@@ -628,7 +643,7 @@
       "name": "Portfolio and CV as a system",
       "status": "shipped",
       "start": "2026-08",
-      "end": null,
+      "end": "2026-11",
       "problem": {
         "short": "Keep the CV, portfolio and recruiter data consistent in Spanish and English, so every version tells the same story.",
         "long": "The same profile is read on a website, downloaded as a PDF and consumed by recruiters and agents. Maintaining each format by hand lets a date, an achievement or a translation change in one place and stay stale in another. Someone exploring the cases in depth and someone assessing the profile quickly also need different reading experiences."
@@ -716,7 +731,7 @@
       "start": "2014-01",
       "end": "2017-12",
       "status": "partial",
-      "visibility": { "priority": 3 }
+      "visibility": { "except": ["cv-ats"], "priority": 3 }
     }
   ],
 
