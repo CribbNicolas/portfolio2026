@@ -1,0 +1,56 @@
+{
+  "schema_version": 8,
+  "id": "229d7939-482c-4555-a33e-252c8d6e5fab",
+  "project_id": "portfolio2026",
+  "topic": "cv/pdf/page-budget",
+  "kind": "decision",
+  "status": "active",
+  "title": "The printed CV type was shrunk once by the author (root 15px, body 10pt); any further shrink or cut still needs the author",
+  "body": "Adding role `vexxana` (2026-12-03) pushed both PDFs to 3 pages. Steps the author chose, in order: `visibility.except: [\"cv-ats\"]` on achievement `freelance-landings` (it repeated the role context), on education `dachary` (partial degree) and on achievement `dinkum-muse-algolia`; they still show on other surfaces. That was not enough (Languages still on page 3), so on the author's explicit request src/styles/cv.css @media print now sets `html { font-size: 15px }` (default was 16px, every rem size scales) and `body { font-size: 10pt }` (was 10.5pt). This departs from the older rule 'never shrink type to fit': it was the author's call, made once. Do not shrink further, lower PRIORITY_CUTOFF/MAX_ACHIEVEMENTS_PER_ROLE in content/schema/resolve-view.ts, or raise the `pages <= 2` check in scripts/pdf-output.check.ts on your own: next time the CV overflows, offer the author concrete cuts (English runs longer; check both PDFs with `pnpm run pdf:local && pnpm run test:pdf`).",
+  "not_derivable": "The CSS shows only the sizes, not that they were an author exception to the no-shrink rule nor which cuts were made for the page budget.",
+  "triggers": [
+    {
+      "on": [
+        "read",
+        "edit"
+      ],
+      "paths": [
+        "src/styles/cv.css",
+        "content/schema/resolve-view.ts",
+        "scripts/pdf-output.check.ts"
+      ]
+    },
+    {
+      "on": [
+        "prompt",
+        "search"
+      ],
+      "keywords": [
+        "cv 2 páginas",
+        "two pages",
+        "pdf pages",
+        "font-size cv"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "type": "file",
+      "path": "src/styles/cv.css",
+      "sha256": "cae234664cb12e97717eb6bc11a7f27291682c5ffa3c1fb95ed19ae8df92055f",
+      "summary": "Cited when this memory was saved."
+    }
+  ],
+  "origin": "model_initiated",
+  "replaces": null,
+  "revisit_when": [],
+  "review": {
+    "issues": [],
+    "accepted": {
+      "by": "dd",
+      "at": "2026-12-04T01:23:36.556Z"
+    }
+  },
+  "created": "2026-12-04T01:23:36.556Z",
+  "updated": "2026-12-04T01:23:36.669Z"
+}
