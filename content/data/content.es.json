@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "locale": "es",
-  "updatedAt": "2026-11-20T12:00:00.000Z",
+  "updatedAt": "2026-12-03T12:00:00.000Z",
 
   "identity": {
     "fullName": "Nicolás Agustín Cribb Barbaro",
@@ -70,6 +70,21 @@
   ],
 
   "roles": [
+    {
+      "id": "vexxana",
+      "company": "Vexxana AI",
+      "title": "Desarrollador Full Stack",
+      "displayTitle": "Desarrollador Full Stack",
+      "employmentType": "full-time",
+      "workMode": "remote",
+      "location": "Rosario, Argentina",
+      "start": "2026-12",
+      "end": null,
+      "context": {
+        "short": "Sistema de microcréditos: cuotas, cuenta corriente, facturación y cobranza. Armé el monorepo Laravel 13 + React 19 con Inertia, permisos por acción, auditoría y CI."
+      },
+      "visibility": { "priority": 1 }
+    },
     {
       "id": "dinkum",
       "company": "Dinkum Interactive",
@@ -252,7 +267,7 @@
       },
       "skillIds": ["ruby"],
       "dimension": "ownership",
-      "visibility": { "priority": 2 }
+      "visibility": { "except": ["cv-ats"], "priority": 2 }
     },
     {
       "id": "adsmovil-audiencias",
@@ -307,7 +322,7 @@
       },
       "skillIds": ["vue", "quasar", "django", "scss", "docker", "wordpress", "javascript"],
       "dimension": "collaboration",
-      "visibility": { "priority": 2 }
+      "visibility": { "except": ["cv-ats"], "priority": 2 }
     }
   ],
 
@@ -628,7 +643,7 @@
       "name": "Portfolio y CV como sistema",
       "status": "shipped",
       "start": "2026-08",
-      "end": null,
+      "end": "2026-11",
       "problem": {
         "short": "Mantener el CV, el portfolio y los datos para reclutadores en español e inglés sin que cada versión cuente una historia distinta.",
         "long": "El mismo perfil se consulta en una web, se descarga como PDF y lo leen reclutadores y agentes. Mantener cada formato a mano hace que una fecha, un logro o una traducción cambien en un lugar y queden viejos en otro. Además, quien quiere recorrer los casos con detalle y quien necesita evaluar el perfil rápido no buscan la misma experiencia."
@@ -716,7 +731,7 @@
       "start": "2014-01",
       "end": "2017-12",
       "status": "partial",
-      "visibility": { "priority": 3 }
+      "visibility": { "except": ["cv-ats"], "priority": 3 }
     }
   ],
 
