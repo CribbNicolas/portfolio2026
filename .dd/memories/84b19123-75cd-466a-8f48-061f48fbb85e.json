@@ -1,0 +1,56 @@
+{
+  "schema_version": 8,
+  "id": "84b19123-75cd-466a-8f48-061f48fbb85e",
+  "project_id": "portfolio2026",
+  "topic": "content/confidentiality/vexxana",
+  "kind": "fact",
+  "status": "active",
+  "title": "Vexxana AI: name the employer and 'sistema de gestión de microcréditos', never the client or 'fondocm'",
+  "body": "Author's decision 2026-12-03 for role `vexxana` in content/data/content.es.json / content.en.json and any LinkedIn copy: the employer 'Vexxana AI' and the domain ('sistema de gestión de microcréditos': cuotas, cuenta corriente, facturación, cobranza) and the stack (Laravel 13, React 19, Inertia) may be published. The client and the repo/product name 'fondocm' must never appear: the repo (github VexxanaAI/fondocm, in WSL at ~/programacion/vexxanaAI/fondocm) is private, for internal team use. Start is 2026-12 (author's first commit 2026-12-02; the repo itself began 2026-11-12 by a teammate, which is NOT the author's start). Full-time, remote, title 'Desarrollador Full Stack'. Any achievement added later follows the same limits: no client name, no screenshots of the app.",
+  "not_derivable": "The confidentiality limit and the start-month choice were the author's answers in conversation; the dataset only shows the result, and the work repo lives outside this one.",
+  "triggers": [
+    {
+      "on": [
+        "read",
+        "edit",
+        "write"
+      ],
+      "paths": [
+        "content/data/content.es.json",
+        "content/data/content.en.json"
+      ]
+    },
+    {
+      "on": [
+        "prompt",
+        "search"
+      ],
+      "keywords": [
+        "vexxana",
+        "fondocm",
+        "microcréditos",
+        "microcredit"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "type": "file",
+      "path": "content/data/content.es.json",
+      "sha256": "1a2dc65bd98143f5afbff37cf74233e0baddcc7aa6632ff34c28c1876a23dd53",
+      "summary": "Cited when this memory was saved."
+    }
+  ],
+  "origin": "model_initiated",
+  "replaces": null,
+  "revisit_when": [],
+  "review": {
+    "issues": [],
+    "accepted": {
+      "by": "dd",
+      "at": "2026-12-04T01:23:30.232Z"
+    }
+  },
+  "created": "2026-12-04T01:23:30.232Z",
+  "updated": "2026-12-04T01:23:30.347Z"
+}
